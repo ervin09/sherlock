@@ -6,14 +6,18 @@ Archive.org
 Championat
 Chatujme.cz
 Codolio
-DeviantArt
 Discord.bio
 GaiaOnline
 GeeksforGeeks
+HackerRank
 Hashnode
+Houzz
 Hubski
 Instapaper
+Itch.io
 Linktree
+Memrise
+Minecraft
 ObservableHQ
 Odysee
 OurDJTalk
@@ -43,4 +47,3 @@ mercadolivre
 opennet
 phpRU
 social.tchncs.de
-threads
