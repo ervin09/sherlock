@@ -4,7 +4,7 @@ AniWorld
 Apple Developer
 Apple Discussions
 Archive.org
-Blogger
+BabyRu
 Championat
 Chatujme.cz
 Codolio
@@ -19,7 +19,6 @@ Linktree
 Memrise
 ObservableHQ
 Odysee
-Outgress
 PCGamer
 Rarible
 Realmeye
